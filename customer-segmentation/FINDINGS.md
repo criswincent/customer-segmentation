@@ -57,7 +57,7 @@
 ![Distribusi fitur](images/07_feature_distributions.png)
 ![Korelasi fitur](images/08_correlation.png)
 
-- **[ISI: tulis 1-2 hal yang kamu lihat di histogram dan heatmap korelasi, misalnya fitur yang berkorelasi kuat atau berdistribusi miring.]**
+
 
 ---
 
